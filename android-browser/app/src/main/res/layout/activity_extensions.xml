@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Extensions Manager"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/accent" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add JavaScript snippets to inject into pages. This is not full Chrome extension support, but it can simulate lightweight page scripts."
+        android:textColor="@color/textSecondary"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp" />
+
+    <EditText
+        android:id="@+id/extensionInput"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:layout_marginTop="16dp"
+        android:hint="Paste JavaScript code here"
+        android:inputType="textMultiLine"
+        android:gravity="top"
+        android:background="@drawable/rounded_panel"
+        android:textColor="@color/text"
+        android:textColorHint="@color/textSecondary"
+        android:padding="12dp" />
+
+    <Button
+        android:id="@+id/addExtensionButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Save Script"
+        android:backgroundTint="@color/accent"
+        android:textColor="@color/background" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Saved scripts"
+        android:textStyle="bold"
+        android:textColor="@color/text"
+        android:layout_marginTop="18dp" />
+
+    <ListView
+        android:id="@+id/extensionList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp"
+        android:dividerHeight="1dp"
+        android:listSelector="@android:color/darker_gray" />
+</LinearLayout>

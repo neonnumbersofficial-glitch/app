@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeonGlass Browser</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">NG</span>
+        <div>
+          <div class="brand-name">NeonGlass</div>
+          <div class="brand-subtitle">Cyber Browser</div>
+        </div>
+      </div>
+
+      <div class="tabs-bar" id="tabsBar"></div>
+
+      <button class="control-btn" id="newTabBtn" title="Open new tab">+</button>
+    </header>
+
+    <section class="nav-panel">
+      <div class="address-panel">
+        <div class="address-label">Address</div>
+        <div class="address-input-wrap">
+          <input id="addressInput" class="address-input" type="text" placeholder="Type URL or search" autocomplete="off" />
+          <button id="goBtn" class="go-btn">GO</button>
+        </div>
+      </div>
+      <div class="status-panel">
+        <div class="pill" id="adBlockStatus">AdBlock: <span>ON</span></div>
+        <button class="small-btn" id="toggleAdBlockBtn">Toggle AdBlock</button>
+      </div>
+    </section>
+
+    <main class="browser-grid">
+      <aside class="sidebar">
+        <div class="panel card">
+          <div class="panel-title">Quick Links</div>
+          <div class="quick-grid">
+            <button class="quick-link" data-url="https://www.google.com">Google</button>
+            <button class="quick-link" data-url="https://www.youtube.com">YouTube</button>
+            <button class="quick-link" data-url="https://www.github.com">GitHub</button>
+            <button class="quick-link" data-url="https://www.reddit.com">Reddit</button>
+          </div>
+        </div>
+
+        <div class="panel card">
+          <div class="panel-title">Bookmarks</div>
+          <ul class="list" id="bookmarksList"></ul>
+          <button class="small-btn full-btn" id="bookmarkPageBtn">Bookmark Page</button>
+        </div>
+
+        <div class="panel card">
+          <div class="panel-title">History</div>
+          <ul class="list" id="historyList"></ul>
+        </div>
+      </aside>
+
+      <section class="content-area">
+        <div class="browser-header">
+          <div class="page-info">
+            <div id="pageTitle" class="page-title">Welcome to NeonGlass</div>
+            <div id="pageUrl" class="page-url">Start by typing a URL or search term.</div>
+          </div>
+          <button class="small-btn" id="clearDataBtn">Clear Storage</button>
+        </div>
+
+        <div class="browser-card">
+          <div id="adBanner" class="ad-banner">Sponsored content blocked</div>
+          <div id="pageDisplay" class="page-display">
+            <div class="page-message">
+              <h2>Liquid Glass Cyber Browser</h2>
+              <p>Type a URL or search query above and press GO.</p>
+              <p>All settings, history, and bookmarks are saved locally in your browser.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NeonGlass Browser</string>
+    <string name="home_url">https://www.duckduckgo.com</string>
+    <string name="extensions_manager_title">Extensions Manager</string>
+</resources>
