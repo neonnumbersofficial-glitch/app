@@ -26,8 +26,7 @@ jobs:
       - name: Build with Gradle
         run: |
           cd android-browser
-          chmod +x gradlew
-          ./gradlew assembleDebug
+          gradle assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v3
